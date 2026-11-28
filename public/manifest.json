@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "MUT8: Survival of the Weirdest",
+  "short_name": "MUT8",
+  "version": "1.0.0",
+  "description": "Evolve, mutate, and survive in a bioluminescent 3D ecosystem. Absorb organisms, grow wild body parts, and dodge extinction.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "MUT8",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage", "unlimitedStorage"],
+  "minimum_chrome_version": "116",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
